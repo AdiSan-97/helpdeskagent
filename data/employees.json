@@ -1,0 +1,7 @@
+{
+    "E1001": {"name": "Maya Lopez", "team": "Sales", "status": "locked"},
+    "E1002": {"name": "Sam Carter", "team": "Marketing", "status": "active"},
+    "E1003": {"name": "Priya Nair", "team": "IT", "status": "active"},
+    "E1004": {"name": "Sam Carter", "team": "Finance", "status": "active"},
+    "E1005": {"name": "Alex Kim", "team": "Sales", "status": "left_company"}
+  }
